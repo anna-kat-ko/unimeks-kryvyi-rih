@@ -36,7 +36,7 @@ export const site: SiteContent = {
     ],
     eventDetails: {
       address: "вул. Володимира Великого (кол. Мелешкіна), 26",
-      date: "5 грудня 2026",
+      date: "12 грудня 2026",
       time: "14:00",
     },
     compare: {
@@ -145,7 +145,7 @@ export const site: SiteContent = {
 
   contacts: {
     address: "вул. Володимира Великого (кол. Мелешкіна), 26",
-    hours: "5 грудня 2026, 14:00",
+    hours: "12 грудня 2026, 14:00",
     mapEmbed:
       "https://www.google.com/maps?cid=11562108722977371012&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF&hl=uk",
     social: [
