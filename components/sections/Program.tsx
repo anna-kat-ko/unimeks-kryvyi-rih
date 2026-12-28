@@ -9,7 +9,7 @@ export default function Program() {
           Програма майстер-класу
         </p>
         <h2 data-rv className="display mb-12 text-[clamp(28px,4.4vw,44px)] leading-[1.08] text-(--color-ink)">
-          Що відбудеться за 1,5 години
+          Що відбудеться за 2 години
         </h2>
 
         <div className="relative flex flex-col gap-0">
